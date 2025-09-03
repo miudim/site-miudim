@@ -1,0 +1,14 @@
+.w3-bar{
+height: 80px; /* altura fixa */
+line-height: 10px; /* centraliza os textos verticalmente */
+padding: 0px 300px;
+flex-direction: column;
+}
+.w3-bar-item{
+  width: 100px;
+}
+.w3-button{
+  background-color: rgb(243, 141, 8);
+  color: brown;
+}
+
